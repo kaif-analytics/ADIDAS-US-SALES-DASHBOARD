@@ -1,10 +1,10 @@
 # Adidas US Sales Dashboard
 
-Project Overview :
+## Project Overview :
 
 This project analyzes Adidas US sales data using Microsoft Power BI.
 
-Tools Used :
+## Tools Used :
 
 Microsoft Power BI
 
@@ -14,7 +14,7 @@ DAX
 
 Microsoft Excel
 
-Project Objectives :
+## Project Objectives :
 
 Analyze Adidas sales performance.
 
@@ -24,7 +24,7 @@ Understand regional sales trends.
 
 Analyze sales by retailer and product category.
 
-Key Features :
+## Key Features :
 
 Interactive dashboard
 
@@ -34,6 +34,6 @@ Regional performance analysis
 
 Product-wise sales insights
 
-Author :
+## Author :
 
-# Kaif
+# Muhammad Kaif
